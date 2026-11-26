@@ -1,0 +1,71 @@
+/* Tira as margens padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Fundo preto com a imagem do personagem posicionada à direita */
+body {
+    background-color: #000000;
+    background-image: url('image\ 1.png');
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: contain;
+    color: #ffffff;
+    height: 100vh;
+    display: flex;
+    align-items: center; /* Centraliza o bloco de texto na vertical */
+}
+
+/* Área do conteúdo à esquerda */
+.container {
+    width: 100%;
+    padding-left: 80px;
+}
+
+.conteudo {
+    max-width: 550px; /* Limita a largura do texto igual no Figma */
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+p {
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 40px;
+}
+
+/* Deixa os botões lado a lado */
+.botoes {
+    display: flex;
+    gap: 25px;
+}
+
+/* Estilo geral dos dois botões */
+.botoes a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 22px;
+    padding: 15px 45px;
+    display: inline-block;
+    transition: opacity 0.2s;
+}
+
+.botoes a:hover {
+    opacity: 0.8; /* Efeito leve ao passar o mouse */
+}
+
+/* Cores específicas de cada botão */
+.btn-steam {
+    background-color: #0f62fe;
+}
+
+.btn-youtube {
+    background-color: #e60000;
+}
